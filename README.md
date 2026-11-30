@@ -58,7 +58,7 @@ cargo test               # in src-tauri
 
 ## Credits and privacy
 
-Fork of [Claude Usage Meter](https://github.com/SelectorsHub/Claude-Usage-Meter-Desktop) by SelectorsHub (MIT). Independent project, not affiliated with Anthropic.
+Inspired by [Claude Usage Meter](https://github.com/SelectorsHub/Claude-Usage-Meter-Desktop) by SelectorsHub (MIT). Rewritten from scratch (Tauri). Independent project, not affiliated with Anthropic.
 The app talks only to claude.ai with your own sign-in and to GitHub for updates. Your login is stored on your PC (Windows DPAPI) and never sent anywhere else.
 
 ## Known limits
@@ -68,4 +68,6 @@ The app talks only to claude.ai with your own sign-in and to GitHub for updates.
 
 ## License
 
-MIT, as the upstream project.
+[PolyForm Noncommercial 1.0.0](LICENSE). Copyright (c) 2026 Cyrille Pillon.
+
+Free for personal and noncommercial use. Commercial use or resale: contact me first.
