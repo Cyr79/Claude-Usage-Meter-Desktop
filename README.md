@@ -4,6 +4,8 @@ Your Claude.ai usage limits in the Windows system tray, with a daily pace check
 and a live context meter for Claude Code.
 GitHub: [Cyr79/Claude-Usage-Meter-Desktop](https://github.com/Cyr79/Claude-Usage-Meter-Desktop)
 
+Project page: [cyrille-pillon.com/claude-usage-meter](https://cyrille-pillon.com/claude-usage-meter) · Made by [Cyrille Pillon](https://cyrille-pillon.com/)
+
 > **Windows only.**
 
 ## What's new in 2.0.0
